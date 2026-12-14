@@ -1,0 +1,34 @@
+{
+  "baris_mentah": 31822,
+  "kolom_mentah": 38,
+  "baris_provinsi": 30893,
+  "baris_nasional": 929,
+  "provinsi": 34,
+  "rentang_provinsi": [
+    "2020-03-01",
+    "2022-09-15"
+  ],
+  "rentang_nasional": [
+    "2020-03-02",
+    "2022-09-16"
+  ],
+  "duplikat_baris_identik_mentah": 0,
+  "duplikat_date_provinsi": 0,
+  "tanggal_cakupan_tidak_lengkap": 41,
+  "tanggal_cakupan_tidak_lengkap_akhir_data": [
+    "2022-09-15"
+  ],
+  "anomali": {
+    "Total Sembuh > Total Kasus": 288,
+    "Total Kematian > Total Kasus": 43,
+    "Total Kasus Aktif negatif": 479,
+    "Kasus Aktif Baru negatif (revisi pencatatan)": 12696,
+    "Kasus Baru != selisih Total Kasus harian": 0,
+    "Nilai kumulatif turun dibanding hari sebelumnya": 0
+  },
+  "total_kasus_provinsi_nilai_terakhir_valid": 6397357,
+  "total_kasus_nasional_tanggal_terakhir": 6405044,
+  "tanggal_terakhir_bersama_nasional_provinsi": "2022-09-15",
+  "selisih_total_kasus_nasional_minus_provinsi_tanggal_bersama": 5329,
+  "rata2_selisih_absolut_kasus_baru_harian": 88.4
+}

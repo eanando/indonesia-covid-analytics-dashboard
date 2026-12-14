@@ -1,0 +1,811 @@
+Tanggal,Provinsi,Jenis Anomali,Nilai Terkait,Perlakuan
+2020-03-01,DKI Jakarta,Total Kasus Aktif negatif,total_active=-56,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-02,DKI Jakarta,Total Kasus Aktif negatif,total_active=-54,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-03,DKI Jakarta,Total Kasus Aktif negatif,total_active=-52,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-03,Jawa Barat,Total Kasus Aktif negatif,total_active=-60,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-04,DKI Jakarta,Total Kasus Aktif negatif,total_active=-50,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-04,Jawa Barat,Total Kasus Aktif negatif,total_active=-59,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-05,DKI Jakarta,Total Kasus Aktif negatif,total_active=-51,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-05,Jawa Barat,Total Kasus Aktif negatif,total_active=-58,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-06,Banten,Total Kasus Aktif negatif,total_active=-115,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-06,DKI Jakarta,Total Kasus Aktif negatif,total_active=-51,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-06,Jawa Barat,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-07,Banten,Total Kasus Aktif negatif,total_active=-115,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-07,DKI Jakarta,Total Kasus Aktif negatif,total_active=-53,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-07,Jawa Barat,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-08,Banten,Total Kasus Aktif negatif,total_active=-117,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-08,DKI Jakarta,Total Kasus Aktif negatif,total_active=-53,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-08,Jawa Barat,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-08,Jawa Tengah,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-09,Banten,Total Kasus Aktif negatif,total_active=-117,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-09,DKI Jakarta,Total Kasus Aktif negatif,total_active=-54,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-09,Jawa Barat,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-09,Jawa Tengah,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-10,Banten,Total Kasus Aktif negatif,total_active=-125,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-10,DKI Jakarta,Total Kasus Aktif negatif,total_active=-54,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-10,Jawa Barat,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-10,Jawa Tengah,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-11,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-11,Banten,Total Kasus Aktif negatif,total_active=-133,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-11,DKI Jakarta,Total Kasus Aktif negatif,total_active=-54,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-11,Jawa Barat,Total Kasus Aktif negatif,total_active=-58,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-11,Jawa Tengah,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-12,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-12,Banten,Total Kasus Aktif negatif,total_active=-136,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-12,DKI Jakarta,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-12,Jawa Barat,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-12,Jawa Tengah,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-13,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-13,Banten,Total Kasus Aktif negatif,total_active=-136,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-13,DKI Jakarta,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-13,Jawa Barat,Total Kasus Aktif negatif,total_active=-54,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-13,Jawa Tengah,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-14,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-14,Banten,Total Kasus Aktif negatif,total_active=-137,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-14,DKI Jakarta,Total Kasus Aktif negatif,total_active=-57,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-14,Jawa Barat,Total Kasus Aktif negatif,total_active=-54,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-14,Jawa Tengah,Total Kasus Aktif negatif,total_active=-19,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-15,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-15,Banten,Total Kasus Aktif negatif,total_active=-141,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-15,DKI Jakarta,Total Kasus Aktif negatif,total_active=-52,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-15,Jawa Barat,Total Kasus Aktif negatif,total_active=-56,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-15,Jawa Tengah,Total Kasus Aktif negatif,total_active=-19,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-16,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-16,Banten,Total Kasus Aktif negatif,total_active=-144,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-16,DKI Jakarta,Total Kasus Aktif negatif,total_active=-53,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-16,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-16,Jawa Barat,Total Kasus Aktif negatif,total_active=-58,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-16,Jawa Tengah,Total Kasus Aktif negatif,total_active=-18,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-17,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-17,Banten,Total Kasus Aktif negatif,total_active=-148,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-17,DKI Jakarta,Total Kasus Aktif negatif,total_active=-52,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-17,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-17,Jawa Barat,Total Kasus Aktif negatif,total_active=-47,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-17,Jawa Tengah,Total Kasus Aktif negatif,total_active=-18,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-17,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,Banten,Total Kasus Aktif negatif,total_active=-150,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,DKI Jakarta,Total Kasus Aktif negatif,total_active=-52,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,Jawa Barat,Total Kasus Aktif negatif,total_active=-46,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,Jawa Tengah,Total Kasus Aktif negatif,total_active=-16,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,Jawa Timur,Total Kasus Aktif negatif,total_active=-352,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-18,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Banten,Total Kasus Aktif negatif,total_active=-154,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,DKI Jakarta,Total Kasus Aktif negatif,total_active=-51,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Jawa Barat,Total Kasus Aktif negatif,total_active=-43,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Jawa Tengah,Total Kasus Aktif negatif,total_active=-14,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Jawa Timur,Total Kasus Aktif negatif,total_active=-349,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Sulawesi Selatan,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-19,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Banten,Total Kasus Aktif negatif,total_active=-160,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,DKI Jakarta,Total Kasus Aktif negatif,total_active=-50,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Jawa Barat,Total Kasus Aktif negatif,total_active=-31,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Jawa Tengah,Total Kasus Aktif negatif,total_active=-11,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Jawa Timur,Total Kasus Aktif negatif,total_active=-340,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Sulawesi Selatan,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-20,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Banten,Total Kasus Aktif negatif,total_active=-162,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,DKI Jakarta,Total Kasus Aktif negatif,total_active=-51,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Jawa Barat,Total Kasus Aktif negatif,total_active=-26,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Jawa Tengah,Total Kasus Aktif negatif,total_active=-11,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Jawa Timur,Total Kasus Aktif negatif,total_active=-332,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Sulawesi Selatan,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-21,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Banten,Total Kasus Aktif negatif,total_active=-164,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,DKI Jakarta,Total Kasus Aktif negatif,total_active=-52,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Jawa Barat,Total Kasus Aktif negatif,total_active=-27,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Jawa Tengah,Total Kasus Aktif negatif,total_active=-11,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Jawa Timur,Total Kasus Aktif negatif,total_active=-318,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Papua,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Sulawesi Selatan,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-22,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Banten,Total Kasus Aktif negatif,total_active=-169,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,DKI Jakarta,Total Kasus Aktif negatif,total_active=-52,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Jawa Barat,Total Kasus Aktif negatif,total_active=-25,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Jawa Tengah,Total Kasus Aktif negatif,total_active=-8,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Jawa Timur,Total Kasus Aktif negatif,total_active=-317,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Papua,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Sulawesi Selatan,Total Kasus Aktif negatif,total_active=-4,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-23,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Banten,Total Kasus Aktif negatif,total_active=-173,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,DKI Jakarta,Total Kasus Aktif negatif,total_active=-58,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Jawa Barat,Total Kasus Aktif negatif,total_active=-27,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Jawa Tengah,Total Kasus Aktif negatif,total_active=-7,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Jawa Timur,Total Kasus Aktif negatif,total_active=-315,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Papua,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Sulawesi Selatan,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-24,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Banten,Total Kasus Aktif negatif,total_active=-177,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,DKI Jakarta,Total Kasus Aktif negatif,total_active=-58,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Jawa Barat,Total Kasus Aktif negatif,total_active=-23,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Jawa Timur,Total Kasus Aktif negatif,total_active=-307,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Papua,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-25,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Banten,Total Kasus Aktif negatif,total_active=-181,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,DKI Jakarta,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Jawa Barat,Total Kasus Aktif negatif,total_active=-19,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Jawa Timur,Total Kasus Aktif negatif,total_active=-295,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-39,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-5,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-26,Sumatera Utara,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Banten,Total Kasus Aktif negatif,total_active=-161,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Jawa Barat,Total Kasus Aktif negatif,total_active=-7,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Jawa Timur,Total Kasus Aktif negatif,total_active=-293,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-39,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-5,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-27,Sumatera Utara,Total Kasus Aktif negatif,total_active=-11,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Bali,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Banten,Total Kasus Aktif negatif,total_active=-160,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Jawa Timur,Total Kasus Aktif negatif,total_active=-283,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-38,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Kepulauan Riau,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-5,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-28,Sumatera Utara,Total Kasus Aktif negatif,total_active=-11,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Bali,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Banten,Total Kasus Aktif negatif,total_active=-162,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Daerah Istimewa Yogyakarta,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Jambi,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Jawa Timur,Total Kasus Aktif negatif,total_active=-300,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-38,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Kepulauan Riau,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-5,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-29,Sumatera Utara,Total Kasus Aktif negatif,total_active=-11,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Banten,Total Kasus Aktif negatif,total_active=-143,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Jawa Timur,Total Kasus Aktif negatif,total_active=-295,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-38,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Kepulauan Riau,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-5,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Sumatera Selatan,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-30,Sumatera Utara,Total Kasus Aktif negatif,total_active=-5,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-31,Banten,Total Kasus Aktif negatif,total_active=-132,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-31,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-31,Jawa Timur,Total Kasus Aktif negatif,total_active=-294,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-31,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-36,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-31,Maluku,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-31,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-5,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-31,Sumatera Utara,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-01,Banten,Total Kasus Aktif negatif,total_active=-127,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-01,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-01,Jawa Timur,Total Kasus Aktif negatif,total_active=-366,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-01,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-36,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-01,Maluku,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-01,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-02,Banten,Total Kasus Aktif negatif,total_active=-124,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-02,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-02,Jawa Timur,Total Kasus Aktif negatif,total_active=-469,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-02,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-36,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-02,Kepulauan Riau,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-02,Maluku,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-02,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-03,Banten,Total Kasus Aktif negatif,total_active=-124,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-03,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-03,Jawa Timur,Total Kasus Aktif negatif,total_active=-430,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-03,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-34,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-03,Maluku,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-03,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-3,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-04,Banten,Total Kasus Aktif negatif,total_active=-125,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-04,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-04,Jawa Timur,Total Kasus Aktif negatif,total_active=-430,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-04,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-35,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-04,Maluku,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-04,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-4,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-05,Banten,Total Kasus Aktif negatif,total_active=-127,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-05,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-05,Jawa Timur,Total Kasus Aktif negatif,total_active=-405,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-05,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-35,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-05,Maluku,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-05,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-4,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-06,Banten,Total Kasus Aktif negatif,total_active=-126,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-06,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-06,Jawa Timur,Total Kasus Aktif negatif,total_active=-412,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-06,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-26,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-06,Maluku,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-06,Sulawesi Utara,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-07,Banten,Total Kasus Aktif negatif,total_active=-124,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-07,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-07,Jawa Timur,Total Kasus Aktif negatif,total_active=-414,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-07,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-27,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-07,Maluku,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-08,Banten,Total Kasus Aktif negatif,total_active=-111,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-08,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-08,Jawa Timur,Total Kasus Aktif negatif,total_active=-437,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-08,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-28,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-09,Banten,Total Kasus Aktif negatif,total_active=-120,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-09,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-09,Jawa Timur,Total Kasus Aktif negatif,total_active=-456,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-09,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-28,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-10,Banten,Total Kasus Aktif negatif,total_active=-104,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-10,Jambi,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-10,Jawa Timur,Total Kasus Aktif negatif,total_active=-464,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-10,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-25,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-11,Banten,Total Kasus Aktif negatif,total_active=-95,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-11,Jawa Timur,Total Kasus Aktif negatif,total_active=-485,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-11,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-25,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-12,Banten,Total Kasus Aktif negatif,total_active=-101,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-12,Jawa Timur,Total Kasus Aktif negatif,total_active=-382,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-12,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-25,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-13,Banten,Total Kasus Aktif negatif,total_active=-108,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-13,Jawa Timur,Total Kasus Aktif negatif,total_active=-339,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-13,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-25,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-14,Banten,Total Kasus Aktif negatif,total_active=-107,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-14,Jawa Timur,Total Kasus Aktif negatif,total_active=-315,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-14,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-26,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-15,Banten,Total Kasus Aktif negatif,total_active=-115,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-15,Jawa Timur,Total Kasus Aktif negatif,total_active=-298,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-15,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-18,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-16,Banten,Total Kasus Aktif negatif,total_active=-104,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-16,Jawa Timur,Total Kasus Aktif negatif,total_active=-292,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-16,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-17,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-17,Banten,Total Kasus Aktif negatif,total_active=-104,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-17,Jawa Timur,Total Kasus Aktif negatif,total_active=-291,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-17,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-16,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-18,Banten,Total Kasus Aktif negatif,total_active=-97,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-18,Jawa Timur,Total Kasus Aktif negatif,total_active=-267,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-18,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-11,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-19,Banten,Total Kasus Aktif negatif,total_active=-98,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-19,Jawa Timur,Total Kasus Aktif negatif,total_active=-232,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-19,Kalimantan Tengah,Total Kasus Aktif negatif,total_active=-6,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-20,Banten,Total Kasus Aktif negatif,total_active=-76,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-20,Jawa Timur,Total Kasus Aktif negatif,total_active=-231,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-21,Banten,Total Kasus Aktif negatif,total_active=-86,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-21,Jawa Timur,Total Kasus Aktif negatif,total_active=-228,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-22,Banten,Total Kasus Aktif negatif,total_active=-90,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-22,Jawa Timur,Total Kasus Aktif negatif,total_active=-227,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-23,Banten,Total Kasus Aktif negatif,total_active=-88,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-23,Jawa Timur,Total Kasus Aktif negatif,total_active=-216,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-24,Banten,Total Kasus Aktif negatif,total_active=-67,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-24,Jawa Timur,Total Kasus Aktif negatif,total_active=-221,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-25,Banten,Total Kasus Aktif negatif,total_active=-60,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-25,Jawa Timur,Total Kasus Aktif negatif,total_active=-172,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-26,Banten,Total Kasus Aktif negatif,total_active=-65,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-26,Jawa Timur,Total Kasus Aktif negatif,total_active=-165,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-27,Banten,Total Kasus Aktif negatif,total_active=-59,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-27,Jawa Timur,Total Kasus Aktif negatif,total_active=-167,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-28,Banten,Total Kasus Aktif negatif,total_active=-56,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-28,Jawa Timur,Total Kasus Aktif negatif,total_active=-131,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-29,Banten,Total Kasus Aktif negatif,total_active=-67,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-29,Jawa Timur,Total Kasus Aktif negatif,total_active=-124,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-30,Banten,Total Kasus Aktif negatif,total_active=-60,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-04-30,Jawa Timur,Total Kasus Aktif negatif,total_active=-62,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-01,Banten,Total Kasus Aktif negatif,total_active=-48,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-01,Jawa Timur,Total Kasus Aktif negatif,total_active=-17,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-02,Banten,Total Kasus Aktif negatif,total_active=-49,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-02,Jawa Timur,Total Kasus Aktif negatif,total_active=-66,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-03,Banten,Total Kasus Aktif negatif,total_active=-45,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-03,Jawa Timur,Total Kasus Aktif negatif,total_active=-4,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-04,Banten,Total Kasus Aktif negatif,total_active=-40,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-04,Jawa Timur,Total Kasus Aktif negatif,total_active=-6,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-05,Banten,Total Kasus Aktif negatif,total_active=-49,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-06,Banten,Total Kasus Aktif negatif,total_active=-24,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-07,Banten,Total Kasus Aktif negatif,total_active=-27,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-05-08,Banten,Total Kasus Aktif negatif,total_active=-15,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-10-25,Jawa Timur,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-10-26,Jawa Timur,Total Kasus Aktif negatif,total_active=-30,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-10-27,Jawa Timur,Total Kasus Aktif negatif,total_active=-25,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-10-28,Jawa Timur,Total Kasus Aktif negatif,total_active=-68,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-10-29,Jawa Timur,Total Kasus Aktif negatif,total_active=-123,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-10-30,Jawa Timur,Total Kasus Aktif negatif,total_active=-493,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-10-31,Jawa Timur,Total Kasus Aktif negatif,total_active=-567,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-01,Jawa Timur,Total Kasus Aktif negatif,total_active=-308,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-02,Jawa Timur,Total Kasus Aktif negatif,total_active=-327,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-03,Jawa Timur,Total Kasus Aktif negatif,total_active=-370,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-04,Jawa Timur,Total Kasus Aktif negatif,total_active=-434,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-05,Jawa Timur,Total Kasus Aktif negatif,total_active=-447,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-06,Jawa Timur,Total Kasus Aktif negatif,total_active=-507,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-07,Jawa Timur,Total Kasus Aktif negatif,total_active=-545,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-08,Jawa Timur,Total Kasus Aktif negatif,total_active=-562,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-09,Jawa Timur,Total Kasus Aktif negatif,total_active=-625,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-10,Jawa Timur,Total Kasus Aktif negatif,total_active=-659,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-11,Jawa Timur,Total Kasus Aktif negatif,total_active=-767,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-12,Jawa Timur,Total Kasus Aktif negatif,total_active=-796,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-13,Jawa Timur,Total Kasus Aktif negatif,total_active=-884,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-14,Jawa Timur,Total Kasus Aktif negatif,total_active=-968,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-15,Jawa Timur,Total Kasus Aktif negatif,total_active=-1067,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-16,Jawa Timur,Total Kasus Aktif negatif,total_active=-1093,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-17,Jawa Timur,Total Kasus Aktif negatif,total_active=-1053,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-18,Jawa Timur,Total Kasus Aktif negatif,total_active=-982,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-19,Jawa Timur,Total Kasus Aktif negatif,total_active=-855,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-20,Jawa Timur,Total Kasus Aktif negatif,total_active=-825,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-21,Jawa Timur,Total Kasus Aktif negatif,total_active=-759,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-22,Jawa Timur,Total Kasus Aktif negatif,total_active=-788,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-23,Jawa Timur,Total Kasus Aktif negatif,total_active=-744,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-24,Jawa Timur,Total Kasus Aktif negatif,total_active=-701,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-25,Jawa Timur,Total Kasus Aktif negatif,total_active=-642,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-26,Jawa Timur,Total Kasus Aktif negatif,total_active=-598,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-27,Jawa Timur,Total Kasus Aktif negatif,total_active=-604,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-28,Jawa Timur,Total Kasus Aktif negatif,total_active=-588,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-29,Jawa Timur,Total Kasus Aktif negatif,total_active=-494,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-11-30,Jawa Timur,Total Kasus Aktif negatif,total_active=-875,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-01,Jawa Timur,Total Kasus Aktif negatif,total_active=-888,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-02,Jawa Timur,Total Kasus Aktif negatif,total_active=-765,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-03,Jawa Timur,Total Kasus Aktif negatif,total_active=-642,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-04,Jawa Timur,Total Kasus Aktif negatif,total_active=-437,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-05,Jawa Timur,Total Kasus Aktif negatif,total_active=-319,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-06,Jawa Timur,Total Kasus Aktif negatif,total_active=-166,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-07,Jawa Timur,Total Kasus Aktif negatif,total_active=-21,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-12-08,Jawa Timur,Total Kasus Aktif negatif,total_active=-35,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-10,Banten,Total Kasus Aktif negatif,total_active=-101,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-11,Banten,Total Kasus Aktif negatif,total_active=-255,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-12,Banten,Total Kasus Aktif negatif,total_active=-243,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-13,Banten,Total Kasus Aktif negatif,total_active=-520,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-14,Banten,Total Kasus Aktif negatif,total_active=-632,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-15,Banten,Total Kasus Aktif negatif,total_active=-716,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-16,Banten,Total Kasus Aktif negatif,total_active=-621,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-17,Banten,Total Kasus Aktif negatif,total_active=-513,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-18,Banten,Total Kasus Aktif negatif,total_active=-761,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-19,Banten,Total Kasus Aktif negatif,total_active=-1024,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-20,Banten,Total Kasus Aktif negatif,total_active=-1087,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-21,Banten,Total Kasus Aktif negatif,total_active=-951,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-22,Banten,Total Kasus Aktif negatif,total_active=-1086,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-23,Banten,Total Kasus Aktif negatif,total_active=-1158,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-24,Banten,Total Kasus Aktif negatif,total_active=-1309,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-25,Banten,Total Kasus Aktif negatif,total_active=-1264,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-26,Banten,Total Kasus Aktif negatif,total_active=-1312,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-27,Banten,Total Kasus Aktif negatif,total_active=-1460,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-02-28,Banten,Total Kasus Aktif negatif,total_active=-1638,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-01,Banten,Total Kasus Aktif negatif,total_active=-1814,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-02,Banten,Total Kasus Aktif negatif,total_active=-1912,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-03,Banten,Total Kasus Aktif negatif,total_active=-2089,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-04,Banten,Total Kasus Aktif negatif,total_active=-2343,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-05,Banten,Total Kasus Aktif negatif,total_active=-2019,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-06,Banten,Total Kasus Aktif negatif,total_active=-2105,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-07,Banten,Total Kasus Aktif negatif,total_active=-2252,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-08,Banten,Total Kasus Aktif negatif,total_active=-1850,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-09,Banten,Total Kasus Aktif negatif,total_active=-2009,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-10,Banten,Total Kasus Aktif negatif,total_active=-2031,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-11,Banten,Total Kasus Aktif negatif,total_active=-2167,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-12,Banten,Total Kasus Aktif negatif,total_active=-1772,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-13,Banten,Total Kasus Aktif negatif,total_active=-1609,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-14,Banten,Total Kasus Aktif negatif,total_active=-1363,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-15,Banten,Total Kasus Aktif negatif,total_active=-1200,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-16,Banten,Total Kasus Aktif negatif,total_active=-1087,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-17,Banten,Total Kasus Aktif negatif,total_active=-478,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-18,Banten,Total Kasus Aktif negatif,total_active=-269,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-03-19,Banten,Total Kasus Aktif negatif,total_active=-29,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-11-10,Gorontalo,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-11-11,Gorontalo,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-11-12,Gorontalo,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-11-30,Gorontalo,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-01,Gorontalo,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-02,Gorontalo,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-03,Gorontalo,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-04,Gorontalo,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-21,Jawa Timur,Total Kasus Aktif negatif,total_active=-8,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-22,Jawa Timur,Total Kasus Aktif negatif,total_active=-15,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-23,Jawa Timur,Total Kasus Aktif negatif,total_active=-18,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-24,Jawa Timur,Total Kasus Aktif negatif,total_active=-14,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-25,Jawa Timur,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-26,Jawa Timur,Total Kasus Aktif negatif,total_active=-28,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-27,Banten,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-27,Jawa Timur,Total Kasus Aktif negatif,total_active=-41,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-28,Jawa Timur,Total Kasus Aktif negatif,total_active=-41,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-29,Jawa Timur,Total Kasus Aktif negatif,total_active=-45,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-30,Jawa Timur,Total Kasus Aktif negatif,total_active=-39,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2021-12-31,Jawa Timur,Total Kasus Aktif negatif,total_active=-39,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-01,Jawa Timur,Total Kasus Aktif negatif,total_active=-37,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-02,Jawa Timur,Total Kasus Aktif negatif,total_active=-37,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-03,Jawa Timur,Total Kasus Aktif negatif,total_active=-36,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-04,Jawa Timur,Total Kasus Aktif negatif,total_active=-43,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-05,Jawa Timur,Total Kasus Aktif negatif,total_active=-44,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-06,Jawa Timur,Total Kasus Aktif negatif,total_active=-39,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-07,Jawa Timur,Total Kasus Aktif negatif,total_active=-41,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-08,Jawa Timur,Total Kasus Aktif negatif,total_active=-31,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-09,Jawa Timur,Total Kasus Aktif negatif,total_active=-37,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-10,Jawa Timur,Total Kasus Aktif negatif,total_active=-37,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-11,Jawa Timur,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-12,Jawa Timur,Total Kasus Aktif negatif,total_active=-14,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-13,Jawa Timur,Total Kasus Aktif negatif,total_active=-4,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-01-14,Jawa Timur,Total Kasus Aktif negatif,total_active=-2,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-07,Jawa Timur,Total Kasus Aktif negatif,total_active=-8,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-08,Jawa Timur,Total Kasus Aktif negatif,total_active=-19,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-09,Jawa Timur,Total Kasus Aktif negatif,total_active=-24,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-10,Jawa Timur,Total Kasus Aktif negatif,total_active=-21,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-11,Bengkulu,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-11,Jawa Timur,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-12,Bengkulu,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-13,Bengkulu,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-16,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-17,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-18,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-19,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-26,Jawa Timur,Total Kasus Aktif negatif,total_active=-9,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-27,Jawa Timur,Total Kasus Aktif negatif,total_active=-26,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-28,Jawa Timur,Total Kasus Aktif negatif,total_active=-20,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-29,Jawa Timur,Total Kasus Aktif negatif,total_active=-25,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-30,Jawa Timur,Total Kasus Aktif negatif,total_active=-26,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-05-31,Jawa Timur,Total Kasus Aktif negatif,total_active=-14,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-01,Jawa Timur,Total Kasus Aktif negatif,total_active=-10,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-02,Jawa Timur,Total Kasus Aktif negatif,total_active=-4,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-03,Jawa Timur,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-07,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-08,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-09,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-10,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-11,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-12,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-22,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-23,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-06-24,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-07-08,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-07-09,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-07-10,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-07-11,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-07-12,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2022-07-13,Aceh,Total Kasus Aktif negatif,total_active=-1,"Nilai asli dipertahankan; ditandai sebagai anomali, tidak dihapus."
+2020-03-06,Banten,Total Kematian > Total Kasus,total_deaths=5; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-07,Banten,Total Kematian > Total Kasus,total_deaths=5; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-08,Banten,Total Kematian > Total Kasus,total_deaths=5; total_cases=2,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-08,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=10; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-09,Banten,Total Kematian > Total Kasus,total_deaths=5; total_cases=2,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-09,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=10; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-10,Banten,Total Kematian > Total Kasus,total_deaths=5; total_cases=2,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-10,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=10; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-11,Banten,Total Kematian > Total Kasus,total_deaths=5; total_cases=2,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-11,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=11; total_cases=3,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-12,Banten,Total Kematian > Total Kasus,total_deaths=6; total_cases=2,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-12,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=11; total_cases=3,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-13,Banten,Total Kematian > Total Kasus,total_deaths=7; total_cases=3,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-13,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=11; total_cases=3,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-14,Banten,Total Kematian > Total Kasus,total_deaths=7; total_cases=4,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-14,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=11; total_cases=5,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-15,Banten,Total Kematian > Total Kasus,total_deaths=7; total_cases=5,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-15,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=11; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-16,Banten,Total Kematian > Total Kasus,total_deaths=7; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-16,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=11; total_cases=7,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Banten,Total Kematian > Total Kasus,total_deaths=8; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=11; total_cases=8,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Banten,Total Kematian > Total Kasus,total_deaths=9; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Jawa Tengah,Total Kematian > Total Kasus,total_deaths=12; total_cases=11,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Jawa Timur,Total Kematian > Total Kasus,total_deaths=33; total_cases=18,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Banten,Total Kematian > Total Kasus,total_deaths=10; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Jawa Timur,Total Kematian > Total Kasus,total_deaths=33; total_cases=21,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Banten,Total Kematian > Total Kasus,total_deaths=13; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Jawa Timur,Total Kematian > Total Kasus,total_deaths=33; total_cases=30,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Banten,Total Kematian > Total Kasus,total_deaths=13; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Banten,Total Kematian > Total Kasus,total_deaths=15; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Banten,Total Kematian > Total Kasus,total_deaths=17; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Sumatera Selatan,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Banten,Total Kematian > Total Kasus,total_deaths=18; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Sumatera Selatan,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Banten,Total Kematian > Total Kasus,total_deaths=19; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Sumatera Selatan,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Banten,Total Kematian > Total Kasus,total_deaths=19; total_cases=6,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Sumatera Selatan,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Sumatera Selatan,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Sumatera Utara,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Sumatera Utara,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-29,Sumatera Utara,Total Kematian > Total Kasus,total_deaths=2; total_cases=1,Nilai asli dipertahankan; CFR hasil hitung ulang = kosong (tidak valid).
+2020-03-01,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=39,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-02,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=41,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-03,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=43,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-03,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-04,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-04,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-05,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-05,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-06,Banten,Total Sembuh > Total Kasus,total_recovered=111; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-06,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-06,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-07,Banten,Total Sembuh > Total Kasus,total_recovered=111; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-07,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-07,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-08,Banten,Total Sembuh > Total Kasus,total_recovered=114; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-08,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-08,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-08,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=11; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-09,Banten,Total Sembuh > Total Kasus,total_recovered=114; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-09,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-09,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-09,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=11; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-10,Banten,Total Sembuh > Total Kasus,total_recovered=122; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-10,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-10,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-10,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=11; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-11,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-11,Banten,Total Sembuh > Total Kasus,total_recovered=130; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-11,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=75; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-11,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-11,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=12; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-12,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-12,Banten,Total Sembuh > Total Kasus,total_recovered=132; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-12,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=79; total_cases=47,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-12,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=60; total_cases=5,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-12,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=12; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-13,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-13,Banten,Total Sembuh > Total Kasus,total_recovered=132; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-13,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=82; total_cases=51,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-13,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=61; total_cases=9,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-13,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=12; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-14,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-14,Banten,Total Sembuh > Total Kasus,total_recovered=134; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-14,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=83; total_cases=53,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-14,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=61; total_cases=9,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-14,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=13; total_cases=5,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-15,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-15,Banten,Total Sembuh > Total Kasus,total_recovered=139; total_cases=5,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-15,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=83; total_cases=61,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-15,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=63; total_cases=9,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-15,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=14; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-16,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-16,Banten,Total Sembuh > Total Kasus,total_recovered=143; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-16,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=83; total_cases=63,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-16,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-16,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=65; total_cases=9,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-16,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=14; total_cases=7,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Banten,Total Sembuh > Total Kasus,total_recovered=146; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-17,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=83; total_cases=65,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=65; total_cases=20,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=15; total_cases=8,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-17,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Banten,Total Sembuh > Total Kasus,total_recovered=147; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=83; total_cases=66,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=67; total_cases=24,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=15; total_cases=11,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=337; total_cases=18,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-18,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Banten,Total Sembuh > Total Kasus,total_recovered=150; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=84; total_cases=68,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=68; total_cases=29,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Jawa Tengah,Total Sembuh > Total Kasus,total_recovered=15; total_cases=13,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=337; total_cases=21,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Sulawesi Selatan,Total Sembuh > Total Kasus,total_recovered=5; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-19,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Banten,Total Sembuh > Total Kasus,total_recovered=153; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=85; total_cases=73,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=68; total_cases=45,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=337; total_cases=30,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Sulawesi Selatan,Total Sembuh > Total Kasus,total_recovered=5; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-20,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Banten,Total Sembuh > Total Kasus,total_recovered=155; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=91; total_cases=81,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=68; total_cases=50,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=337; total_cases=39,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Sulawesi Selatan,Total Sembuh > Total Kasus,total_recovered=5; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-21,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Banten,Total Sembuh > Total Kasus,total_recovered=155; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=94; total_cases=83,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=69; total_cases=53,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=337; total_cases=53,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Sulawesi Selatan,Total Sembuh > Total Kasus,total_recovered=5; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-22,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Banten,Total Sembuh > Total Kasus,total_recovered=158; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,DKI Jakarta,Total Sembuh > Total Kasus,total_recovered=94; total_cases=83,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=69; total_cases=59,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=337; total_cases=55,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Sulawesi Selatan,Total Sembuh > Total Kasus,total_recovered=5; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-23,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Banten,Total Sembuh > Total Kasus,total_recovered=161; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Daerah Istimewa Yogyakarta,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=71; total_cases=61,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=337; total_cases=58,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Sulawesi Selatan,Total Sembuh > Total Kasus,total_recovered=5; total_cases=4,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-24,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Banten,Total Sembuh > Total Kasus,total_recovered=164; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=72; total_cases=66,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=338; total_cases=67,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-25,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Banten,Total Sembuh > Total Kasus,total_recovered=168; total_cases=6,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Jawa Barat,Total Sembuh > Total Kasus,total_recovered=72; total_cases=71,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=338; total_cases=80,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=39; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-26,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Banten,Total Sembuh > Total Kasus,total_recovered=171; total_cases=31,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=338; total_cases=83,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=39; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-27,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Bali,Total Sembuh > Total Kasus,total_recovered=3; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Banten,Total Sembuh > Total Kasus,total_recovered=178; total_cases=41,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=340; total_cases=97,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=39; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-28,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-29,Banten,Total Sembuh > Total Kasus,total_recovered=180; total_cases=43,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-29,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-29,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=368; total_cases=109,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-29,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=39; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-29,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-29,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-30,Banten,Total Sembuh > Total Kasus,total_recovered=183; total_cases=65,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-30,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-30,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=368; total_cases=116,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-30,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=39; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-30,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-30,Sumatera Utara,Total Sembuh > Total Kasus,total_recovered=10; total_cases=7,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-31,Banten,Total Sembuh > Total Kasus,total_recovered=184; total_cases=79,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-31,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-31,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=368; total_cases=117,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-31,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=41; total_cases=7,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-03-31,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-01,Banten,Total Sembuh > Total Kasus,total_recovered=190; total_cases=91,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-01,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-01,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=445; total_cases=126,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-01,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=41; total_cases=7,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-01,Maluku,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-01,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-02,Banten,Total Sembuh > Total Kasus,total_recovered=191; total_cases=97,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-02,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-02,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=536; total_cases=126,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-02,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=41; total_cases=7,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-02,Maluku,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-02,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-03,Banten,Total Sembuh > Total Kasus,total_recovered=195; total_cases=101,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-03,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-03,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=543; total_cases=173,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-03,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=41; total_cases=9,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-03,Maluku,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-03,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-04,Banten,Total Sembuh > Total Kasus,total_recovered=197; total_cases=104,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-04,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-04,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=546; total_cases=178,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-04,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=43; total_cases=10,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-04,Maluku,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-04,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-05,Banten,Total Sembuh > Total Kasus,total_recovered=201; total_cases=108,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-05,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-05,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=554; total_cases=213,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-05,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=43; total_cases=10,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-05,Maluku,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-05,Sulawesi Utara,Total Sembuh > Total Kasus,total_recovered=5; total_cases=3,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-06,Banten,Total Sembuh > Total Kasus,total_recovered=209; total_cases=119,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-06,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-06,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=565; total_cases=222,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-06,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=43; total_cases=19,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-06,Maluku,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-07,Banten,Total Sembuh > Total Kasus,total_recovered=213; total_cases=125,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-07,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-07,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=567; total_cases=227,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-07,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=45; total_cases=20,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-07,Maluku,Total Sembuh > Total Kasus,total_recovered=2; total_cases=1,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-08,Banten,Total Sembuh > Total Kasus,total_recovered=219; total_cases=144,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-08,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-08,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=582; total_cases=242,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-08,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=45; total_cases=20,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-09,Banten,Total Sembuh > Total Kasus,total_recovered=229; total_cases=148,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-09,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-09,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=625; total_cases=278,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-09,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=45; total_cases=20,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-10,Banten,Total Sembuh > Total Kasus,total_recovered=233; total_cases=169,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-10,Jambi,Total Sembuh > Total Kasus,total_recovered=4; total_cases=2,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-10,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=659; total_cases=308,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-10,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=46; total_cases=24,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-11,Banten,Total Sembuh > Total Kasus,total_recovered=253; total_cases=200,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-11,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=686; total_cases=323,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-11,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=46; total_cases=24,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-12,Banten,Total Sembuh > Total Kasus,total_recovered=260; total_cases=202,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-12,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=693; total_cases=434,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-12,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=46; total_cases=24,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-13,Banten,Total Sembuh > Total Kasus,total_recovered=269; total_cases=206,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-13,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=699; total_cases=486,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-13,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=47; total_cases=25,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-14,Banten,Total Sembuh > Total Kasus,total_recovered=272; total_cases=212,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-14,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=709; total_cases=522,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-14,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=47; total_cases=25,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-15,Banten,Total Sembuh > Total Kasus,total_recovered=280; total_cases=213,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-15,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=713; total_cases=547,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-15,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=47; total_cases=33,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-16,Banten,Total Sembuh > Total Kasus,total_recovered=284; total_cases=228,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-16,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=716; total_cases=560,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-16,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=47; total_cases=34,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-17,Banten,Total Sembuh > Total Kasus,total_recovered=292; total_cases=237,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-17,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=719; total_cases=570,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-17,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=47; total_cases=35,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-18,Banten,Total Sembuh > Total Kasus,total_recovered=296; total_cases=249,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-18,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=726; total_cases=604,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-18,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=47; total_cases=41,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-19,Banten,Total Sembuh > Total Kasus,total_recovered=300; total_cases=252,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-19,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=728; total_cases=647,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-19,Kalimantan Tengah,Total Sembuh > Total Kasus,total_recovered=47; total_cases=46,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-20,Banten,Total Sembuh > Total Kasus,total_recovered=308; total_cases=282,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-20,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=729; total_cases=652,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-21,Banten,Total Sembuh > Total Kasus,total_recovered=314; total_cases=282,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-21,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=731; total_cases=662,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-22,Banten,Total Sembuh > Total Kasus,total_recovered=321; total_cases=285,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-22,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=761; total_cases=698,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-23,Banten,Total Sembuh > Total Kasus,total_recovered=322; total_cases=288,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-23,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=773; total_cases=725,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-24,Banten,Total Sembuh > Total Kasus,total_recovered=324; total_cases=311,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-24,Jawa Timur,Total Sembuh > Total Kasus,total_recovered=787; total_cases=745,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-25,Banten,Total Sembuh > Total Kasus,total_recovered=326; total_cases=322,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-26,Banten,Total Sembuh > Total Kasus,total_recovered=327; total_cases=322,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2020-04-29,Banten,Total Sembuh > Total Kasus,total_recovered=346; total_cases=340,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-19,Banten,Total Sembuh > Total Kasus,total_recovered=28351; total_cases=28162,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-20,Banten,Total Sembuh > Total Kasus,total_recovered=28480; total_cases=28235,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-21,Banten,Total Sembuh > Total Kasus,total_recovered=28587; total_cases=28484,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-22,Banten,Total Sembuh > Total Kasus,total_recovered=28833; total_cases=28598,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-23,Banten,Total Sembuh > Total Kasus,total_recovered=29150; total_cases=28849,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-24,Banten,Total Sembuh > Total Kasus,total_recovered=29335; total_cases=28890,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-25,Banten,Total Sembuh > Total Kasus,total_recovered=29549; total_cases=29153,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-26,Banten,Total Sembuh > Total Kasus,total_recovered=29830; total_cases=29389,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-27,Banten,Total Sembuh > Total Kasus,total_recovered=30008; total_cases=29426,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-02-28,Banten,Total Sembuh > Total Kasus,total_recovered=30228; total_cases=29472,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-01,Banten,Total Sembuh > Total Kasus,total_recovered=30422; total_cases=29493,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-02,Banten,Total Sembuh > Total Kasus,total_recovered=30615; total_cases=29590,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-03,Banten,Total Sembuh > Total Kasus,total_recovered=30860; total_cases=29663,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-04,Banten,Total Sembuh > Total Kasus,total_recovered=31120; total_cases=29674,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-05,Banten,Total Sembuh > Total Kasus,total_recovered=31304; total_cases=30189,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-06,Banten,Total Sembuh > Total Kasus,total_recovered=31401; total_cases=30202,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-07,Banten,Total Sembuh > Total Kasus,total_recovered=31557; total_cases=30214,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-08,Banten,Total Sembuh > Total Kasus,total_recovered=31742; total_cases=30805,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-09,Banten,Total Sembuh > Total Kasus,total_recovered=31998; total_cases=30905,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-10,Banten,Total Sembuh > Total Kasus,total_recovered=32157; total_cases=31043,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-11,Banten,Total Sembuh > Total Kasus,total_recovered=32341; total_cases=31092,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-12,Banten,Total Sembuh > Total Kasus,total_recovered=32424; total_cases=31576,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-13,Banten,Total Sembuh > Total Kasus,total_recovered=32509; total_cases=31824,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-14,Banten,Total Sembuh > Total Kasus,total_recovered=32576; total_cases=32139,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-15,Banten,Total Sembuh > Total Kasus,total_recovered=32701; total_cases=32429,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).
+2021-03-16,Banten,Total Sembuh > Total Kasus,total_recovered=32833; total_cases=32676,Nilai asli dipertahankan; Recovery Rate hasil hitung ulang = kosong (tidak valid).

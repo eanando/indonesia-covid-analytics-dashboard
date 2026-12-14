@@ -1,0 +1,39 @@
+Nama Kolom,Tipe Data,Jumlah Missing,Persen Missing,Missing (Level Provinsi),Jumlah Nilai Unik,Nilai Minimum,Nilai Maksimum,Status Validasi,Catatan
+Date,str,0,0.0,0,930,,,Valid,
+Location ISO Code,str,0,0.0,0,35,,,Valid,
+Location,str,0,0.0,0,35,,,Valid,
+New Cases,int64,0,0.0,0,2591,0.0,64718.0,Valid,
+New Deaths,int64,0,0.0,0,405,0.0,2069.0,Valid,
+New Recovered,int64,0,0.0,0,2541,0.0,61361.0,Valid,
+New Active Cases,int64,0,0.0,0,2562,-29938.0,39165.0,Valid dengan catatan,13101 baris bernilai negatif (revisi pencatatan); dipertahankan.
+Total Cases,int64,0,0.0,0,22951,1.0,6405044.0,Valid,
+Total Deaths,int64,0,0.0,0,6419,0.0,157876.0,Anomali,43 baris provinsi: Total Kematian > Total Kasus; dipertahankan dan ditandai.
+Total Recovered,int64,0,0.0,0,21124,0.0,6218708.0,Anomali,288 baris provinsi: Total Sembuh > Total Kasus; dipertahankan dan ditandai.
+Total Active Cases,int64,0,0.0,0,8412,-2343.0,586113.0,Anomali,479 baris bernilai negatif (Total Kasus - Kematian - Sembuh < 0); dipertahankan dan ditandai.
+Location Level,str,0,0.0,0,2,,,Valid,Kolom konstan/penanda level; tidak disertakan pada dataset bersih.
+City or Regency,float64,31822,100.0,30893,0,,,Kosong,Kolom kosong 100%; tidak disertakan pada dataset bersih.
+Province,str,929,2.92,0,34,,,Valid (missing struktural),Missing hanya pada baris level Country (kolom tidak berlaku untuk nasional).
+Country,str,0,0.0,0,1,,,Valid,Kolom konstan/penanda level; tidak disertakan pada dataset bersih.
+Continent,str,0,0.0,0,1,,,Valid,Kolom konstan/penanda level; tidak disertakan pada dataset bersih.
+Island,str,929,2.92,0,7,,,Valid (missing struktural),Missing hanya pada baris level Country (kolom tidak berlaku untuk nasional).
+Time Zone,str,929,2.92,0,3,,,Valid (missing struktural),Missing hanya pada baris level Country (kolom tidak berlaku untuk nasional).
+Special Status,str,27264,85.68,26335,3,,,Valid (missing struktural),Kosong untuk provinsi tanpa status khusus; bukan data hilang.
+Total Regencies,int64,0,0.0,0,18,1.0,416.0,Valid,
+Total Cities,float64,901,2.83,901,10,1.0,98.0,Perlu perhatian,Terdapat missing pada baris provinsi; tidak diimputasi.
+Total Districts,int64,0,0.0,0,35,44.0,7230.0,Valid,
+Total Urban Villages,float64,904,2.84,904,33,35.0,8488.0,Perlu perhatian,Terdapat missing pada baris provinsi; tidak diimputasi.
+Total Rural Villages,float64,929,2.92,929,34,275.0,74953.0,Perlu perhatian,Terdapat missing pada baris provinsi; tidak diimputasi.
+Area (km2),int64,0,0.0,0,35,664.0,1916907.0,Valid,
+Population,int64,0,0.0,0,35,648407.0,265185520.0,Valid,
+Population Density,float64,0,0.0,0,35,8.59,16334.31,Valid,
+Longitude,float64,0,0.0,0,35,96.91052174,138.69603,Valid,
+Latitude,float64,0,0.0,0,35,-8.682205,4.225614628,Valid,
+New Cases per Million,float64,0,0.0,0,6753,0.0,1459.04,Valid,
+Total Cases per Million,float64,0,0.0,0,27298,0.01,130231.62,Valid,
+New Deaths per Million,float64,0,0.0,0,809,0.0,63.8,Valid,
+Total Deaths per Million,float64,0,0.0,0,13212,0.0,1632.6,Valid,
+Total Deaths per 100rb,float64,0,0.0,0,6408,0.0,163.26,Valid,
+Case Fatality Rate,str,0,0.0,0,1328,,,Perlu validasi,Tersimpan sebagai teks berakhiran '%'. Dikonversi ke angka dan dihitung ulang dari nilai kumulatif; nilai tidak valid (pembilang > penyebut) dikosongkan.
+Case Recovered Rate,str,0,0.0,0,6170,,,Perlu validasi,Tersimpan sebagai teks berakhiran '%'. Dikonversi ke angka dan dihitung ulang dari nilai kumulatif; nilai tidak valid (pembilang > penyebut) dikosongkan.
+Growth Factor of New Cases,float64,1939,6.09,1935,682,0.0,175.0,Perlu perhatian,Missing umumnya muncul saat pembagi kemungkinan nol; penyebab pasti tidak dapat dipastikan dari data sehingga tidak diimputasi.
+Growth Factor of New Deaths,float64,3447,10.83,3442,380,0.0,134.5,Perlu perhatian,Missing umumnya muncul saat pembagi kemungkinan nol; penyebab pasti tidak dapat dipastikan dari data sehingga tidak diimputasi.
